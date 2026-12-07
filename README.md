@@ -5,15 +5,17 @@
 <p align="center">
   <a href="https://www.ariefsn.dev"><img src="https://img.shields.io/badge/ariefsn.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://linkedin.com/in/ariefsn04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/ariefsn"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://gitlab.com/ariefsn"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/></a>
   <a href="https://publiz.app"><img src="https://img.shields.io/badge/Publiz-ff3e00?style=for-the-badge&logoColor=white" alt="Publiz"/></a>
   <a href="https://wujud.app"><img src="https://img.shields.io/badge/Wujud-00add8?style=for-the-badge&logoColor=white" alt="Wujud"/></a>
-  <img src="https://img.shields.io/badge/Apatu-soon-e0af68?style=for-the-badge" alt="Apatu"/>
+  <a href="https://apatu.id"><img src="https://img.shields.io/badge/Apatu-beta-e0af68?style=for-the-badge" alt="Apatu"/></a>
   <img src="https://komarev.com/ghpvc/?username=ariefsn&style=for-the-badge&color=565f89&label=profile+views" alt="Profile views"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/ariefsn">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=FF8A3D&center=true&vCenter=true&width=640&lines=Go+on+the+backend%2C+Svelte+on+the+front;Solo-building+SaaS+from+East+Java+%F0%9F%87%AE%F0%9F%87%A9;Open+source+for+the+Svelte+5+ecosystem;Design+%E2%86%92+code+%E2%86%92+deploy" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=FF8A3D&center=true&vCenter=true&width=640&lines=Go+on+the+backend%2C+Svelte+on+the+front;Solo-building+SaaS+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Open+source+for+the+Svelte+5+ecosystem;Design+%E2%86%92+code+%E2%86%92+deploy" alt="Typing intro"/>
   </a>
 </p>
 
@@ -35,12 +37,12 @@ type Engineer struct {
 func main() {
 	ayik := Engineer{
 		Name:     "Arief Setiyo Nugroho",
-		Location: "East Java, Indonesia",
+		Location: "Indonesia",
 		Stack:    []string{"Go", "Bun", "SvelteKit", "Flutter"},
 		Building: []string{"Publiz", "Wujud", "Apatu"},
 		Loves:    []string{"developer tooling", "component architecture", "shipping solo"},
 	}
-	_ = ayik // 5+ years of Go, still not tired of it
+	_ = ayik // 7+ years of Go, still not tired of it
 }
 ```
 
@@ -62,6 +64,9 @@ func main() {
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
         <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
       </p>
     </td>
     <td width="33%" valign="top">
@@ -70,14 +75,18 @@ func main() {
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
         <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
         <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3>🎮 Apatu</h3>
-      <p>A fun, kid-friendly web game — playful learning right in the browser.</p>
+      <h3>🎮 <a href="https://apatu.id">Apatu</a></h3>
+      <p>A light guessing game — read the clues, guess who I am. Play solo or with the family.</p>
       <p>
-        <img src="https://img.shields.io/badge/status-coming_soon-e0af68?style=flat-square"/>
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/status-beta-e0af68?style=flat-square"/>
       </p>
     </td>
   </tr>
@@ -125,7 +134,7 @@ func main() {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ariefsn&theme=tokyo-night&hide_border=true&bg_color=0b1020&color=a9b1d6&line=ff3e00&point=00add8&area=true&area_color=ff3e00" alt="Contribution graph" width="100%"/>
+  <sub>Most of my day-to-day work lives on <a href="https://gitlab.com/ariefsn">GitLab</a>.</sub>
 </p>
 
 <!-- Snake: works after the "Generate snake" workflow runs once (Actions tab → Run workflow) -->
@@ -140,5 +149,5 @@ func main() {
 ---
 
 <p align="center">
-  <sub>Built with 🥛 &amp; 💧 in East Java · If something I made helped you, a ⭐ goes a long way.</sub>
+  <sub>Built with 🥛 &amp; 💧 in Indonesia · If something I made helped you, a ⭐ goes a long way.</sub>
 </p>
