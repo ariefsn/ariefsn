@@ -1,13 +1,22 @@
-"""Render a GitLab contribution heatmap SVG from the public calendar.json.
+"""Render a GitLab contribution heatmap SVG, keeping an all-time history.
 
-Usage: python3 gitlab_activity.py <gitlab-username> <output.svg>
+Usage: python3 gitlab_activity.py <gitlab-username> <output.svg> <history.json>
+
+Data sources, merged into <history.json> on every run:
+- the public calendar.json (last 12 months, same numbers as the profile page);
+- once, a backfill from the Events API (GitLab keeps ~3 years of events),
+  when GITLAB_READ_TOKEN (scope read_api) is set;
+- the previous history, read from HISTORY_URL (the published output branch).
+
 Standard library only, so it runs on a bare GitHub Actions runner.
 """
 
 import json
+import os
 import sys
+import urllib.error
 import urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 
 BG = "#0b1020"
@@ -22,12 +31,70 @@ PAD = 24
 WEEKS = 53
 
 
-def fetch(user: str) -> dict[date, int]:
-    url = f"https://gitlab.com/users/{user}/calendar.json"
-    req = urllib.request.Request(url, headers={"User-Agent": "readme-activity"})
+UA = {"User-Agent": "readme-activity"}
+
+
+def get_json(url: str, headers: dict | None = None):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as r:
-        raw = json.load(r)
+        return json.load(r), r.headers
+
+
+def fetch_calendar(user: str) -> dict[date, int]:
+    raw, _ = get_json(f"https://gitlab.com/users/{user}/calendar.json")
     return {date.fromisoformat(k): int(v) for k, v in raw.items()}
+
+
+def fetch_events(user: str, token: str) -> dict[date, int]:
+    """Count events per day, as far back as GitLab still keeps them."""
+    after = (date.today() - timedelta(days=3 * 365 + 7)).isoformat()
+    counts: dict[date, int] = {}
+    page = 1
+    while page:
+        url = (f"https://gitlab.com/api/v4/users/{user}/events"
+               f"?per_page=100&page={page}&after={after}&sort=desc")
+        events, headers = get_json(url, {"PRIVATE-TOKEN": token})
+        for e in events:
+            # Profile calendar counts in the user's local time; Indonesia is UTC+7.
+            ts = datetime.fromisoformat(e["created_at"].replace("Z", "+00:00"))
+            d = ts.astimezone(timezone(timedelta(hours=7))).date()
+            counts[d] = counts.get(d, 0) + 1
+        nxt = headers.get("X-Next-Page")
+        page = int(nxt) if nxt else 0
+    return counts
+
+
+def load_history(url: str | None) -> dict:
+    if not url:
+        return {"days": {}, "backfilled": False}
+    try:
+        data, _ = get_json(url)
+        return data
+    except (urllib.error.HTTPError, urllib.error.URLError, ValueError):
+        return {"days": {}, "backfilled": False}
+
+
+def collect(user: str, history_path: str) -> dict[date, int]:
+    hist = load_history(os.environ.get("HISTORY_URL"))
+    days = {date.fromisoformat(k): int(v) for k, v in hist.get("days", {}).items()}
+
+    token = os.environ.get("GITLAB_READ_TOKEN")
+    if token and not hist.get("backfilled"):
+        for d, c in fetch_events(user, token).items():
+            days[d] = max(days.get(d, 0), c)
+        hist["backfilled"] = True
+
+    # Inside its window the calendar is the source of truth, zeros included.
+    cal = fetch_calendar(user)
+    window_start = date.today() - timedelta(days=365)
+    for d in [d for d in days if d >= window_start]:
+        days[d] = 0
+    days.update(cal)
+
+    hist["days"] = {d.isoformat(): c for d, c in sorted(days.items()) if c > 0}
+    with open(history_path, "w", encoding="utf-8") as f:
+        json.dump(hist, f, indent=0)
+    return {d: c for d, c in days.items() if c > 0}
 
 
 def streaks(days: list[date], data: dict[date, int]) -> tuple[int, int]:
@@ -67,9 +134,11 @@ def render(user: str, data: dict[date, int]) -> str:
     else:
         cuts = [1, 2, 3]
 
-    total = sum(data.get(d, 0) for d in days)
-    active = sum(1 for d in days if data.get(d, 0))
-    current, longest = streaks(days, data)
+    first = min(data) if data else today
+    all_days = [first + timedelta(n) for n in range((today - first).days + 1)]
+    total = sum(data.values())
+    year = sum(data.get(d, 0) for d in days)
+    current, longest = streaks(all_days, data)
 
     grid_w = WEEKS * STEP - GAP
     width = PAD * 2 + 28 + grid_w
@@ -85,8 +154,8 @@ def render(user: str, data: dict[date, int]) -> str:
     ]
 
     stats = [
-        (f"{total:,}", "Contributions"),
-        (str(active), "Active days"),
+        (f"{total:,}", f"Total since {first.strftime('%b %Y')}"),
+        (f"{year:,}", "Last 12 months"),
         (f"{current} day{'s' if current != 1 else ''}", "Current streak"),
         (f"{longest} day{'s' if longest != 1 else ''}", "Longest streak"),
     ]
@@ -131,8 +200,8 @@ def render(user: str, data: dict[date, int]) -> str:
 
 
 def main() -> None:
-    user, path = sys.argv[1], sys.argv[2]
-    svg = render(user, fetch(user))
+    user, path, history_path = sys.argv[1], sys.argv[2], sys.argv[3]
+    svg = render(user, collect(user, history_path))
     with open(path, "w", encoding="utf-8") as f:
         f.write(svg + "\n")
 
