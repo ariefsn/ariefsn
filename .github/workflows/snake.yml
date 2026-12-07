@@ -25,6 +25,11 @@ jobs:
           mkdir -p dist
           python3 .github/scripts/gitlab_activity.py ariefsn dist/gitlab-activity.svg dist/gitlab-history.json
 
+      - name: Generate download badges
+        env:
+          PREVIOUS_URL: https://raw.githubusercontent.com/${{ github.repository }}/output/badges
+        run: python3 .github/scripts/badges.py dist/badges
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
