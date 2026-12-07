@@ -49,6 +49,8 @@ func main() {
 - 🛠️ I handle the whole thing: **design → frontend → backend → infra → deploy**
 - 🚀 Indie maker running my own products under one roof
 - 🧩 Writing small, focused open source libraries — mostly for **Svelte 5**
+- 📦 Running my own dockerized services — **surat** for email, **html-pdf** for documents — across all my products
+- 🤖 Built **Komit**, a VS Code extension that writes my commit messages — I use it every day
 - 💬 Ask me about **Go, SvelteKit, Svelte 5 runes, Docker & self-hosting**
 
 ---
@@ -67,6 +69,8 @@ func main() {
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
         <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
         <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MJML-E94E31?style=flat-square&logoColor=white"/>
       </p>
     </td>
     <td width="33%" valign="top">
@@ -79,13 +83,22 @@ func main() {
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
         <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
         <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MJML-E94E31?style=flat-square&logoColor=white"/>
       </p>
     </td>
     <td width="33%" valign="top">
       <h3>🎮 <a href="https://apatu.id">Apatu</a></h3>
       <p>A light guessing game — read the clues, guess who I am. Play solo or with the family.</p>
       <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
         <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MJML-E94E31?style=flat-square&logoColor=white"/>
         <img src="https://img.shields.io/badge/status-beta-e0af68?style=flat-square"/>
       </p>
     </td>
@@ -98,11 +111,13 @@ func main() {
 
 | Project | What it does | |
 |---|---|---|
+| [**Komit**](https://github.com/ariefsn/vsce-komit) | VS Code extension: commit messages &amp; PR descriptions from your actual changes, with any AI provider · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ariefsn.komit) · [Open VSX](https://open-vsx.org/extension/ariefsn/komit) | [![](https://img.shields.io/open-vsx/dt/ariefsn/komit?style=flat-square&color=a371f7&label=downloads)](https://open-vsx.org/extension/ariefsn/komit) ![](https://img.shields.io/github/stars/ariefsn/vsce-komit?style=flat-square&color=a371f7&label=★) |
 | [**svelte-use**](https://github.com/ariefsn/svelte-use) | Reactive utility composables for Svelte 5, inspired by VueUse · [docs](https://svelte-use.ariefsn.dev) | ![](https://img.shields.io/github/stars/ariefsn/svelte-use?style=flat-square&color=ff3e00&label=★) |
 | [**svelte-video-editor**](https://github.com/ariefsn/svelte-video-editor) | Host-agnostic video timeline editor for Svelte 5 | ![](https://img.shields.io/github/stars/ariefsn/svelte-video-editor?style=flat-square&color=ff3e00&label=★) |
 | [**sveltekit-proxy**](https://github.com/ariefsn/sveltekit-proxy) | Proxy helper for SvelteKit server hooks | ![](https://img.shields.io/github/stars/ariefsn/sveltekit-proxy?style=flat-square&color=ff3e00&label=★) |
 | [**dust**](https://github.com/ariefsn/dust) | Go CLI + TUI that cleans dev caches (dry-run by default) | ![](https://img.shields.io/github/stars/ariefsn/dust?style=flat-square&color=00add8&label=★) |
-| [**surat**](https://github.com/ariefsn/surat) | Dockerized email notification service with MJML &amp; Handlebars | ![](https://img.shields.io/github/stars/ariefsn/surat?style=flat-square&color=3178c6&label=★) |
+| [**surat**](https://github.com/ariefsn/surat) | Dockerized email service: MJML templates, Handlebars variables, SMTP &amp; Swagger docs | [![](https://img.shields.io/docker/pulls/ariefsn/surat?style=flat-square&color=2496ed&logo=docker&logoColor=white&label=pulls)](https://hub.docker.com/r/ariefsn/surat) ![](https://img.shields.io/github/stars/ariefsn/surat?style=flat-square&color=3178c6&label=★) |
+| [**html-pdf**](https://github.com/ariefsn/html-pdf) | Dockerized HTML → PDF service with Handlebars, Puppeteer &amp; a NATS queue | [![](https://img.shields.io/docker/pulls/ariefsn/html-to-pdf?style=flat-square&color=2496ed&logo=docker&logoColor=white&label=pulls)](https://hub.docker.com/r/ariefsn/html-to-pdf) ![](https://img.shields.io/github/stars/ariefsn/html-pdf?style=flat-square&color=3178c6&label=★) |
 | [**alquran-dart**](https://github.com/ariefsn/alquran-dart) | Offline Quran verses, translations, juz &amp; surah for Dart | ![](https://img.shields.io/github/stars/ariefsn/alquran-dart?style=flat-square&color=0175c2&label=★) |
 
 ---
@@ -113,10 +128,11 @@ func main() {
 
 | | |
 |---|---|
-| **Backend** | <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/> |
+| **Backend** | <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/> |
 | **Frontend** | <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white"/> |
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> |
 | **Database** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> |
+| **Email** | <img src="https://img.shields.io/badge/MJML-E94E31?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/Handlebars-000000?style=for-the-badge&logo=handlebarsdotjs&logoColor=white"/> |
 | **Queue** | <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white"/> |
 | **Testing** | <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge"/> |
 | **API** | <img src="https://img.shields.io/badge/REST_API-565f89?style=for-the-badge"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/> |
