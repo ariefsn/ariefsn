@@ -1,0 +1,144 @@
+<p align="center">
+  <img src="./assets/header.svg" alt="Arief Setiyo Nugroho — Senior Software Engineer" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://www.ariefsn.dev"><img src="https://img.shields.io/badge/ariefsn.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://linkedin.com/in/ariefsn04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://publiz.app"><img src="https://img.shields.io/badge/Publiz-ff3e00?style=for-the-badge&logoColor=white" alt="Publiz"/></a>
+  <a href="https://wujud.app"><img src="https://img.shields.io/badge/Wujud-00add8?style=for-the-badge&logoColor=white" alt="Wujud"/></a>
+  <img src="https://img.shields.io/badge/Apatu-soon-e0af68?style=for-the-badge" alt="Apatu"/>
+  <img src="https://komarev.com/ghpvc/?username=ariefsn&style=for-the-badge&color=565f89&label=profile+views" alt="Profile views"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ariefsn">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=FF8A3D&center=true&vCenter=true&width=640&lines=Go+on+the+backend%2C+Svelte+on+the+front;Solo-building+SaaS+from+East+Java+%F0%9F%87%AE%F0%9F%87%A9;Open+source+for+the+Svelte+5+ecosystem;Design+%E2%86%92+code+%E2%86%92+deploy" alt="Typing intro"/>
+  </a>
+</p>
+
+---
+
+### 👋 About me
+
+```go
+package main
+
+type Engineer struct {
+	Name     string
+	Location string
+	Stack    []string
+	Building []string
+	Loves    []string
+}
+
+func main() {
+	ayik := Engineer{
+		Name:     "Arief Setiyo Nugroho",
+		Location: "East Java, Indonesia",
+		Stack:    []string{"Go", "Bun", "SvelteKit", "Flutter"},
+		Building: []string{"Publiz", "Wujud", "Apatu"},
+		Loves:    []string{"developer tooling", "component architecture", "shipping solo"},
+	}
+	_ = ayik // 5+ years of Go, still not tired of it
+}
+```
+
+- 🛠️ I handle the whole thing: **design → frontend → backend → infra → deploy**
+- 🚀 Indie maker running my own products under one roof
+- 🧩 Writing small, focused open source libraries — mostly for **Svelte 5**
+- 💬 Ask me about **Go, SvelteKit, Svelte 5 runes, Docker & self-hosting**
+
+---
+
+### 🚀 Currently building
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📅 <a href="https://publiz.app">Publiz</a></h3>
+      <p>Social media scheduling &amp; comment management — plan, publish, and reply across platforms from one place.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>✨ <a href="https://wujud.app">Wujud</a></h3>
+      <p>AI generation tools — images, video, audio and more — with a REST API, MCP server, and webhooks for builders.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎮 Apatu</h3>
+      <p>A fun, kid-friendly web game — playful learning right in the browser.</p>
+      <p>
+        <img src="https://img.shields.io/badge/status-coming_soon-e0af68?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📦 Open source
+
+| Project | What it does | |
+|---|---|---|
+| [**svelte-use**](https://github.com/ariefsn/svelte-use) | Reactive utility composables for Svelte 5, inspired by VueUse · [docs](https://svelte-use.ariefsn.dev) | ![](https://img.shields.io/github/stars/ariefsn/svelte-use?style=flat-square&color=ff3e00&label=★) |
+| [**svelte-video-editor**](https://github.com/ariefsn/svelte-video-editor) | Host-agnostic video timeline editor for Svelte 5 | ![](https://img.shields.io/github/stars/ariefsn/svelte-video-editor?style=flat-square&color=ff3e00&label=★) |
+| [**sveltekit-proxy**](https://github.com/ariefsn/sveltekit-proxy) | Proxy helper for SvelteKit server hooks | ![](https://img.shields.io/github/stars/ariefsn/sveltekit-proxy?style=flat-square&color=ff3e00&label=★) |
+| [**dust**](https://github.com/ariefsn/dust) | Go CLI + TUI that cleans dev caches (dry-run by default) | ![](https://img.shields.io/github/stars/ariefsn/dust?style=flat-square&color=00add8&label=★) |
+| [**surat**](https://github.com/ariefsn/surat) | Dockerized email notification service with MJML &amp; Handlebars | ![](https://img.shields.io/github/stars/ariefsn/surat?style=flat-square&color=3178c6&label=★) |
+| [**alquran-dart**](https://github.com/ariefsn/alquran-dart) | Offline Quran verses, translations, juz &amp; surah for Dart | ![](https://img.shields.io/github/stars/ariefsn/alquran-dart?style=flat-square&color=0175c2&label=★) |
+
+---
+
+### 🧰 Tech stack
+
+<div align="center">
+
+| | |
+|---|---|
+| **Backend** | <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/> |
+| **Frontend** | <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white"/> |
+| **Mobile** | <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> |
+| **Database** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> |
+| **Queue** | <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white"/> |
+| **Testing** | <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge"/> |
+| **API** | <img src="https://img.shields.io/badge/REST_API-565f89?style=for-the-badge"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/> |
+| **DevOps** | <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/> |
+| **Architecture** | <img src="https://img.shields.io/badge/Clean_Architecture-7aa2f7?style=for-the-badge"/> <img src="https://img.shields.io/badge/Atomic_Design-bb9af7?style=for-the-badge"/> <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white"/> |
+
+</div>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ariefsn&theme=tokyonight&hide_border=true&background=0b1020&ring=FF3E00&fire=FF8A3D&currStreakLabel=FF8A3D" alt="GitHub streak" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ariefsn&theme=tokyo-night&hide_border=true&bg_color=0b1020&color=a9b1d6&line=ff3e00&point=00add8&area=true&area_color=ff3e00" alt="Contribution graph" width="100%"/>
+</p>
+
+<!-- Snake: works after the "Generate snake" workflow runs once (Actions tab → Run workflow) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariefsn/ariefsn/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariefsn/ariefsn/output/snake.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ariefsn/ariefsn/output/snake.svg"/>
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub>Built with 🥛 &amp; 💧 in East Java · If something I made helped you, a ⭐ goes a long way.</sub>
+</p>
