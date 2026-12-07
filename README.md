@@ -127,6 +127,7 @@ func main() {
 
 ---
 
+<!-- github-only:start -->
 ### 📊 GitHub activity
 
 <p align="center">
@@ -145,6 +146,15 @@ func main() {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/ariefsn/ariefsn/output/snake.svg"/>
   </picture>
 </p>
+<!-- github-only:end -->
+
+<!-- gitlab-only:start
+### 📊 GitLab activity
+
+<p align="center">
+  <img src="./assets/gitlab-activity.svg" alt="GitLab contributions" width="100%"/>
+</p>
+gitlab-only:end -->
 
 ---
 
