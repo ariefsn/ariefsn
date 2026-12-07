@@ -3,8 +3,6 @@ name: GitLab sync
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "30 0 * * *" # daily, refreshes the GitLab activity graph
   workflow_dispatch:
 
 jobs:
@@ -16,26 +14,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Generate GitLab activity graph
-        run: python3 .github/scripts/gitlab_activity.py ariefsn assets/gitlab-activity.svg
-
-      - name: Build the GitLab flavour of the README
-        run: |
-          python3 - <<'PY'
-          import re
-          p = "README.md"
-          s = open(p, encoding="utf-8").read()
-          s = re.sub(r"<!-- github-only:start -->.*?<!-- github-only:end -->\n*", "", s, flags=re.S)
-          s = s.replace("<!-- gitlab-only:start\n", "").replace("gitlab-only:end -->\n", "")
-          open(p, "w", encoding="utf-8").write(s)
-          PY
-
       - name: Push to GitLab
         env:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/gitlab-activity.svg
-          git commit -m "GitLab profile: README flavour + activity graph"
-          git push --force "https://oauth2:${GITLAB_TOKEN}@gitlab.com/ariefsn/ariefsn.git" HEAD:main
+        run: git push --force "https://oauth2:${GITLAB_TOKEN}@gitlab.com/ariefsn/ariefsn.git" HEAD:main

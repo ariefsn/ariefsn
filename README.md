@@ -127,15 +127,12 @@ func main() {
 
 ---
 
-<!-- github-only:start -->
-### 📊 GitHub activity
+### 📊 Activity
+
+<p align="center"><b>GitHub</b></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ariefsn&theme=tokyonight&hide_border=true&background=0b1020&ring=FF3E00&fire=FF8A3D&currStreakLabel=FF8A3D" alt="GitHub streak" height="170"/>
-</p>
-
-<p align="center">
-  <sub>Most of my day-to-day work lives on <a href="https://gitlab.com/ariefsn">GitLab</a>.</sub>
 </p>
 
 <!-- Snake: works after the "Generate snake" workflow runs once (Actions tab → Run workflow) -->
@@ -146,15 +143,13 @@ func main() {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/ariefsn/ariefsn/output/snake.svg"/>
   </picture>
 </p>
-<!-- github-only:end -->
 
-<!-- gitlab-only:start
-### 📊 GitLab activity
+<p align="center"><b>GitLab</b></p>
 
+<!-- Generated daily by the "Generate snake" workflow into the output branch -->
 <p align="center">
-  <img src="./assets/gitlab-activity.svg" alt="GitLab contributions" width="100%"/>
+  <a href="https://gitlab.com/ariefsn"><img src="https://raw.githubusercontent.com/ariefsn/ariefsn/output/gitlab-activity.svg" alt="GitLab contributions" width="100%"/></a>
 </p>
-gitlab-only:end -->
 
 ---
 
