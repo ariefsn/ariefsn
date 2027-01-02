@@ -50,6 +50,7 @@ BADGES = {
     "npm-sveltekit-proxy": ("dl/mo", "cb3837", "npm", npm("sveltekit-proxy")),
     "pub-alfurqan": ("dl/mo", "0175c2", "dart", pub("alfurqan")),
     "openvsx-komit": ("downloads", "a371f7", "", openvsx("ariefsn", "komit")),
+    "openvsx-ibadah": ("downloads", "a371f7", "", openvsx("ariefsn", "ibadah")),
     "docker-surat": ("pulls", "2496ed", "docker", docker("ariefsn/surat")),
     "docker-html-to-pdf": ("pulls", "2496ed", "docker", docker("ariefsn/html-to-pdf")),
 }

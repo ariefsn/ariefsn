@@ -58,8 +58,8 @@
     </g>
 
     <!-- right: terminal card -->
-    <g transform="translate(800,70)">
-      <rect width="340" height="186" rx="14" fill="#0f1428" stroke="#2a2f4a"/>
+    <g transform="translate(800,57)">
+      <rect width="340" height="212" rx="14" fill="#0f1428" stroke="#2a2f4a"/>
       <circle cx="22" cy="20" r="6" fill="#f7768e"/>
       <circle cx="42" cy="20" r="6" fill="#e0af68"/>
       <circle cx="62" cy="20" r="6" fill="#9ece6a"/>
@@ -67,7 +67,8 @@
       <text class="mono dim fade d4" x="20" y="92">ariefsn · aka Ayik</text>
       <text class="mono fade d5" x="20" y="124"><tspan class="ok">$</tspan> ls ~/building</text>
       <text class="mono dim fade d6" x="20" y="152">publiz  wujud  apatu</text>
-      <rect class="cursor" x="20" y="164" width="11" height="4" fill="#c0caf5"/>
+      <text class="mono dim fade d6" x="20" y="178">kiwod  kepanggil</text>
+      <rect class="cursor" x="20" y="190" width="11" height="4" fill="#c0caf5"/>
     </g>
   </g>
 </svg>

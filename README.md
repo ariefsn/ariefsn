@@ -10,6 +10,8 @@
   <a href="https://publiz.app"><img src="https://img.shields.io/badge/Publiz-ff3e00?style=for-the-badge&logoColor=white" alt="Publiz"/></a>
   <a href="https://wujud.app"><img src="https://img.shields.io/badge/Wujud-00add8?style=for-the-badge&logoColor=white" alt="Wujud"/></a>
   <a href="https://apatu.id"><img src="https://img.shields.io/badge/Apatu-beta-e0af68?style=for-the-badge" alt="Apatu"/></a>
+  <a href="https://kiwod.id"><img src="https://img.shields.io/badge/Kiwod-1f6b58?style=for-the-badge&logoColor=white" alt="Kiwod"/></a>
+  <a href="https://kepanggil.id"><img src="https://img.shields.io/badge/Kepanggil-ef4023?style=for-the-badge&logoColor=white" alt="Kepanggil"/></a>
   <img src="https://komarev.com/ghpvc/?username=ariefsn&style=for-the-badge&color=565f89&label=profile+views" alt="Profile views"/>
 </p>
 
@@ -39,7 +41,7 @@ func main() {
 		Name:     "Arief Setiyo Nugroho",
 		Location: "Indonesia",
 		Stack:    []string{"Go", "Bun", "SvelteKit", "Flutter"},
-		Building: []string{"Publiz", "Wujud", "Apatu"},
+		Building: []string{"Publiz", "Wujud", "Apatu", "Kiwod", "Kepanggil"},
 		Loves:    []string{"developer tooling", "component architecture", "shipping solo"},
 	}
 	_ = ayik // 7+ years of Go, still not tired of it
@@ -103,6 +105,35 @@ func main() {
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🔎 <a href="https://kiwod.id">Kiwod</a></h3>
+      <p>Pay-as-you-go SEO tools for Indonesia — keyword research, SERP checks, site audits, and rank tracking, no subscription needed.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MJML-E94E31?style=flat-square&logoColor=white"/>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📄 <a href="https://kepanggil.id">Kepanggil</a></h3>
+      <p>From CV to interview — write your CV once in English and Indonesian, fit it to each job, send applications with cover letters by email, track them, and practise the interview with AI. Free to start, with a REST API and MCP server on paid plans.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MJML-E94E31?style=flat-square&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -112,6 +143,7 @@ func main() {
 | Project | What it does | |
 |---|---|---|
 | [**Komit**](https://github.com/ariefsn/vsce-komit) | VS Code extension: commit messages &amp; PR descriptions from your actual changes, with any AI provider · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ariefsn.komit) · [Open VSX](https://open-vsx.org/extension/ariefsn/komit) | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fopenvsx-komit.json)](https://open-vsx.org/extension/ariefsn/komit) ![](https://img.shields.io/github/stars/ariefsn/vsce-komit?style=flat-square&color=a371f7&label=★) |
+| [**Ibadah**](https://github.com/ariefsn/vsce-ibadah) | VS Code extension: Muslim prayer times with reminders, adhan, qibla &amp; an offline Quran · [Marketplace](https://marketplace.visualstudio.com/items?itemName=ariefsn.ibadah) · [Open VSX](https://open-vsx.org/extension/ariefsn/ibadah) | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fopenvsx-ibadah.json)](https://open-vsx.org/extension/ariefsn/ibadah) ![](https://img.shields.io/github/stars/ariefsn/vsce-ibadah?style=flat-square&color=a371f7&label=★) |
 | [**svelte-use**](https://github.com/ariefsn/svelte-use) | Reactive utility composables for Svelte 5, inspired by VueUse · [docs](https://svelte-use.ariefsn.dev) | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fnpm-svelte-use.json)](https://www.npmjs.com/package/@ariefsn/svelte-use) ![](https://img.shields.io/github/stars/ariefsn/svelte-use?style=flat-square&color=ff3e00&label=★) |
 | [**svelte-video-editor**](https://github.com/ariefsn/svelte-video-editor) | Host-agnostic video timeline editor for Svelte 5 | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fnpm-svelte-video-editor.json)](https://www.npmjs.com/package/@ariefsn/svelte-video-editor) ![](https://img.shields.io/github/stars/ariefsn/svelte-video-editor?style=flat-square&color=ff3e00&label=★) |
 | [**sveltekit-proxy**](https://github.com/ariefsn/sveltekit-proxy) | Proxy helper for SvelteKit server hooks | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fnpm-sveltekit-proxy.json)](https://www.npmjs.com/package/sveltekit-proxy) ![](https://img.shields.io/github/stars/ariefsn/sveltekit-proxy?style=flat-square&color=ff3e00&label=★) |
@@ -119,6 +151,15 @@ func main() {
 | [**surat**](https://github.com/ariefsn/surat) | Dockerized email service: MJML templates, Handlebars variables, SMTP &amp; Swagger docs | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fdocker-surat.json)](https://hub.docker.com/r/ariefsn/surat) ![](https://img.shields.io/github/stars/ariefsn/surat?style=flat-square&color=3178c6&label=★) |
 | [**html-pdf**](https://github.com/ariefsn/html-pdf) | Dockerized HTML → PDF service with Handlebars, Puppeteer &amp; a NATS queue | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fdocker-html-to-pdf.json)](https://hub.docker.com/r/ariefsn/html-to-pdf) ![](https://img.shields.io/github/stars/ariefsn/html-pdf?style=flat-square&color=3178c6&label=★) |
 | [**alquran-dart**](https://github.com/ariefsn/alquran-dart) | Offline Quran verses, translations, juz &amp; surah for Dart | [![](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2Fariefsn%2Fariefsn%2Foutput%2Fbadges%2Fpub-alfurqan.json)](https://pub.dev/packages/alfurqan) ![](https://img.shields.io/github/stars/ariefsn/alquran-dart?style=flat-square&color=0175c2&label=★) |
+
+#### 🤝 Contributions
+
+[**rscode**](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust · **4 merged PRs** · [6 issues reported](https://github.com/rokartur/rscode/issues?q=is%3Aissue+author%3Aariefsn)
+
+- [#1288](https://github.com/rokartur/rscode/pull/1288) — visible text selection in extension inputs on macOS
+- [#1454](https://github.com/rokartur/rscode/pull/1454) — file chooser for file inputs in webviews on macOS
+- [#2104](https://github.com/rokartur/rscode/pull/2104) — keyboard focus for webviews that focus themselves on macOS
+- [#2128](https://github.com/rokartur/rscode/pull/2128) — gutter icons of extension decorations
 
 ---
 
